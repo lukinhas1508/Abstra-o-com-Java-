@@ -41,7 +41,9 @@ public class Main {
         bootcamp.getConteudos().add(m);
 
         System.out.println("================================");
+
         Dev devLucas = new Dev();
+
         devLucas.setNome("Lucas");
         System.out.println("Conteudos inscritos Lucas:" + devLucas.getConteudosInscritos());
         System.out.println("Conteudos concluidos Lucas:" + devLucas.getConteudosConcluidos());
@@ -49,6 +51,7 @@ public class Main {
         System.out.println("================================");
 
         Dev devMau = new Dev();
+
         devMau.setNome("Mauricio");
         System.out.println("Conteudos inscritos Mauricio:" + devMau.getConteudosInscritos());
         System.out.println("Conteudos concluidos Mauricio:" + devMau.getConteudosConcluidos());
@@ -56,6 +59,7 @@ public class Main {
         System.out.println("================================");
 
         Dev devMathias = new Dev();
+
         devMau.setNome("Mathias");
         System.out.println("Conteudos inscritos Mathias:" + devMathias.getConteudosInscritos());
         System.out.println("Conteudos concluidos mathias:" + devMathias.getConteudosConcluidos());
@@ -63,13 +67,13 @@ public class Main {
         System.out.println("================================");
 
         Dev devPH = new Dev();
+
         devMau.setNome("PH");
         System.out.println("Conteudos inscritos PH: " + devPH.getConteudosInscritos());
-
-
         System.out.println("Conteudos concluidos PH:" + devPH.getConteudosConcluidos());
 
         System.out.println("================================");
+
     }
 
 }
