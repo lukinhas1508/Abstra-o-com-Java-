@@ -1,28 +1,18 @@
 package br.com.dio.desafio.dominio;
 
-public class Curso {
+public class Curso extends Conteudo{
 
-    private String titulo, descricao;
+
     private int cargaHoraria;
 
     public Curso() {
     }
 
-    public String getDescricao() {
-        return descricao;
+    @Override
+    public double calcularXp() {
+        return XP_PADRAO * cargaHoraria;
     }
 
-    public void setDescricao(String descricao) {
-        this.descricao = descricao;
-    }
-
-    public String getTitulo() {
-        return titulo;
-    }
-
-    public void setTitulo(String titulo) {
-        this.titulo = titulo;
-    }
 
     public int getCargaHoraria() {
         return cargaHoraria;
@@ -36,8 +26,8 @@ public class Curso {
     public String toString() {
         return "Curso{" +
                 "cargaHoraria=" + cargaHoraria +
-                ", titulo='" + titulo + '\'' +
-                ", descricao='" + descricao + '\'' +
+                ", titulo='" + getTitulo() + '\'' +
+                ", descricao='" + getDescricao() + '\'' +
                 '}';
     }
 }
